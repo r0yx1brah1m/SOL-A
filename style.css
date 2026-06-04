@@ -1,0 +1,28 @@
+.menu-items{
+    display: flex;
+    flex-direction: column; /* تحت بعض */
+    gap: 15px;
+}
+
+.item{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    color: white;
+    font-size: 22px;
+}
+.menu-items{
+    display: flex;
+    flex-direction: column; /* تحت بعض */
+    gap: 15px;
+}
+
+.item{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    color: white;
+    font-size: 22px;
+}

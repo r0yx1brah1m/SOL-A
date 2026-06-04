@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html>
+    
+ 
+    
+
+
+    
+<div class="topbar">
+
+<div>
+
+<h2 style="color:#d4af37;">SOLÉA</h2>
+
+<p style="font-size:14px;color:#aaa;">
+@SOLÉA
+</p>
+
+</div>
+
+<div class="lang">
+
+<button>EN</button>
+
+<button>AR</button>
+
+</div>
+
+</div>
+
+
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+}
+
+.hero-content h1{
+
+font-size:80px;
+color:#d4af37;
+
+animation:fade 2s;
+
+}
+
+.hero-content p{
+
+margin-top:20px;
+font-size:22px;
+
+}
+
+.enter-btn{
+
+display:inline-block;
+
+margin-top:35px;
+
+padding:15px 35px;
+
+background:#d4af37;
+
+color:black;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+/* TOP BAR */
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+background:rgba(0,0,0,.92);
+
+backdrop-filter:blur(10px);
+
+padding:15px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+z-index:1000;
+
+}
+
+/* LANGUAGE */
+
+.lang button{
+
+padding:8px 15px;
+
+border:none;
+
+margin-left:8px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+}
+
+/* CATEGORY MENU */
+
+.categories{
+
+display:flex;
+
+gap:10px;
+
+overflow-x:auto;
+
+padding:15px;
+
+background:#000;
+
+position:sticky;
+
+top:70px;
+
+z-index:999;
+
+}
+
+.categories a{
+
+text-decoration:none;
+
+color:#d4af37;
+
+border:1px solid #333;
+
+padding:10px 18px;
+
+border-radius:25px;
+
+white-space:nowrap;
+
+}
+
+/* SECTIONS */
+
+.section{
+
+padding:70px 25px;
+
+}
+ 
+
+.section h2{
+
+color:#d4af37;
+
+margin-bottom:30px;
+
+border-bottom:1px solid #333;
+
+padding-bottom:10px;
+
+}
+.section h1{
+    color: crimson;
+
+}
+.item{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:18px 0;
+
+border-bottom:1px solid #222;
+
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>YOUR RESTO</h1>
+
+<p>Luxury Dining Experience</p>
+
+<a href="#menu" class="enter-btn">
+
+Explore Menu
+
+</a>
+
+</div>
+
+</section>
+
+<!-- NAV -->
+
+<div class="topbar">
+
+<h3>YOUR LOGO</h3>
+
+<div class="lang">
+
+<button>EN</button>
+
+<button>AR</button>
+
+</div>
+
+</div>
+
+<!-- CATEGORIES -->
+
+<div class="categories" id="menu">
+
+<a href="#starters">Signature drinks</a>
+
+<a href="#mains">Classic Mixed Drinks</a>
+
+<a href="#cocktails">Shots</a>
+
+<a href="#desserts">Bottle</a>
+
+<a href="#drinks">Refreshments</a>
+
+</div>
+
+<!-- STARTERS -->
+
+<section class="section" id="starters">
+
+<h2>Signature Cocktails</h2>
+
+<div class="item">
+
+<span>Soléa Sunset</span>
+
+<span>$12</span>
+
+</div>
+<div class="item">
+
+<span>Espresso Martini</span>
+
+<span>$12</span>
+
+</div>
+<div class="item">
+
+<span>Jäger Bomb</span>
+
+<span>$11</span>
+
+</div>
+<div class="item">
+
+<span>Mojito</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Margarita</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Piña Colada</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Strawberry Daiquiri</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Blue Lagoon</span>
+
+<span>$9</span>
+
+</div>
+ 
+
+</section>
+ 
+<!-- MAINS -->
+
+<section class="section" id="mains">
+
+<h2>Classic Mixed Drinks</h2>
+
+<div class="item">
+
+<span>Whiskey & Coke</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Whiskey & Ginger Ale</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Vodka & Energy Drink</span>
+
+<span>$10</span>
+
+</div>
+<div class="item">
+
+<span>Gin & Tonic</span>
+
+<span>$9</span>
+
+</div>
+<div class="item">
+
+<span>Tequila & Sprite</span>
+
+<span>$9</span>
+
+</div>
+<div class="item">
+
+<span>Tequila & Orange Juice</span>
+
+<span>$9</span>
+
+</div>
+<div class="item">
+
+<span>Vodka & Orange Juice</span>
+
+<span>$8</span>
+
+</div>
+<div class="item">
+
+<span>Vodka & Cranberry Juice</span>
+
+<span>$8</span>
+
+</div>
+<div class="item">
+
+<span>Vodka & Soda</span>
+
+<span>$8</span>
+
+</div>
+<div class="item">
+
+<span>Rum & Coke</span>
+
+<span>$8</span>
+
+</div>
+<div class="item">
+
+<span>Rum & Sprite</span>
+
+<span>$8</span>
+
+</div>
+<div class="item">
+
+<span>Rum & Pineapple Juice</span>
+
+<span>$8</span>
+
+</div>
+ 
+
+</section>
+
+<!-- COCKTAILS -->
+
+<section class="section" id="cocktails">
+
+<h2>Shots</h2>
+
+<div class="item">
+
+<span>Kamikaze Shot</span>
+
+<span>$6</span>
+
+</div>
+<div class="item">
+
+<span>Tequila Shot</span>
+
+<span>$5</span>
+
+</div>
+<div class="item">
+
+<span>Jägermeister Shot</span>
+
+<span>$5</span>
+
+</div>
+<div class="item">
+
+<span>Whiskey Shot</span>
+
+<span>$5</span>
+
+</div>
+<div class="item">
+
+<span>Vodka Shot</span>
+
+<span>$4</span>
+
+</div>
+<div class="item">
+
+<span>Rum Shot</span>
+
+<span>$4</span>
+
+</div>
+
+
+</section>
+
+<!-- DESSERT -->
+
+<section class="section" id="desserts">
+
+<h2>Bottle</h2>
+<h2>Vodka</h2>
+
+<div class="item">
+
+<span>Absolut Vodka</span>
+
+<span>$70</span>
+
+</div>
+<h2>Whiskey</h2>
+<div class="item">
+
+<span>Jack Daniel's</span>
+
+<span>$90</span>
+
+</div><div class="item">
+
+<span>Chivas Regal 12</span>
+
+<span>$120</span>
+
+</div>
+<h2>Tequila</h2>
+<div class="item">
+
+<span>Jose Cuervo Silver</span>
+
+<span>$90</span>
+
+</div>
+<h2>Liqueurs</h2>
+
+<div class="item">
+
+<span>Jägermeister</span>
+
+<span>$90</span>
+
+</div>
+<h1>All Bottle Service Includes: 
+    <br>
+* Ice Bucket<br>
+* Soft Drink Mixers</h1>
+</section>
+
+<!-- drinks -->
+
+<section class="section" id="drinks">
+
+<h2>Refreshments</h2>
+
+<div class="item">
+
+<span>Energy Drink</span>
+
+<span>$4</span>
+
+</div>
+<div class="item">
+
+<span>Orange Juice</span>
+
+<span>$3</span>
+
+</div>
+<div class="item">
+
+<span>Pineapple Juice</span>
+
+<span>$3</span>
+
+</div>
+<div class="item">
+
+<span>Cranberry Juice</span>
+
+<span>$3</span>
+
+</div>
+
+
+ 
+<div class="item">
+
+<span>Coca-Cola</span>
+
+<span>$2</span>
+
+</div>
+<div class="item">
+
+<span>Diet Coke</span>
+
+<span>$2</span>
+
+</div>
+<div class="item">
+
+<span>Sprite</span>
+
+<span>$2</span>
+
+</div>
+<div class="item">
+
+<span>Soda Water</span>
+
+<span>$2</span>
+
+</div>
+<div class="item">
+
+<span>Tonic Water</span>
+
+<span>$2</span>
+
+</div>
+</section>
+
+</body>
+
+</html>
+
